@@ -1,27 +1,33 @@
 ### Artemiy Morozov
 
-Web developer. I build client sites end to end — design, build, deploy, and a CMS the client can
-actually use — and then keep them online on infrastructure I own.
+I build websites for clients — and then keep them alive.
 
-The last two steps are where most of the pain is, so I built the tooling for them myself.
+The design is the easy half. The interesting half starts once it is approved: the deploy that must
+not take the live site down, the domain, the certificate, the client who needs to change a price at
+midnight without calling me. I got tired of renting that from a platform, so I built my own.
 
-**[FrostDeploy](https://github.com/ARTFROST1/FrostDeploy)** — a self-hosted deploy platform for your
-own VPS. The Vercel workflow on hardware you own: connect a repository, press Deploy, and get atomic
-releases, automatic HTTPS, live build logs and one-click rollback. Node 22, SQLite, Caddy and
-systemd — no Docker, runs on a 1 GB box.
+**[FrostDeploy](https://github.com/ARTFROST1/FrostDeploy)** — a self-hosted deploy platform. The
+Vercel workflow on a server you own: connect a repository, press Deploy, get atomic releases,
+automatic HTTPS, live build logs and a rollback that takes about a second. Node 22, SQLite, Caddy and
+systemd — no Docker, happy on a 1 GB box.
 
-**Astro starter** — a production skeleton for commissioned sites: SEO, sitemap, content collections,
-islands, zero JavaScript by default. Every new client site starts from it.
+**Astro starter** — the skeleton every client site starts from: SEO, sitemaps, content collections,
+islands, zero JavaScript by default. Pages are HTML again.
 
-**Client CMS portal** — a companion app where clients edit their own content: click an element on
-the live site, edit the field, publish. The change is committed to Git and redeployed automatically.
+**Client CMS portal** — the client opens their own site, clicks a heading, edits it, presses publish.
+The change is committed to Git and redeployed automatically. No CMS database, no admin panel to
+babysit.
 
-Together they are one pipeline: a repository becomes a live site on its own domain, with a working
-CMS, in minutes.
+Three parts of one pipeline: a repository becomes a live site, on its own domain, with a working CMS,
+in minutes.
 
-**Stack** — TypeScript · Node · Astro · React · Next.js · Tailwind · SQLite / Drizzle · Hono ·
-Caddy · systemd · Vitest
+**What I care about** — pages that are HTML rather than a JavaScript framework impersonating one;
+deploys that roll themselves back when the healthcheck fails; clients who never have to ask me to
+change a phone number.
 
-Open for website work — feel free to write in English or Russian.
+**Stack** — TypeScript · Node · Astro · React · Next.js · Tailwind · SQLite / Drizzle · Hono · Caddy ·
+systemd · Vitest
+
+Open for website work — write in English or Russian.
 
 [![FrostDeploy](https://img.shields.io/badge/FrostDeploy-open_the_project-38bdf8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ARTFROST1/FrostDeploy)
