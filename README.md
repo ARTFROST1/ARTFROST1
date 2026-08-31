@@ -6,7 +6,7 @@ The design is the easy half. The interesting half starts once it is approved: th
 not take the live site down, the domain, the certificate, the client who needs to change a price at
 midnight without calling me. I got tired of renting that from a platform, so I built my own.
 
-**[FrostDeploy](https://github.com/ARTFROST1/FrostDeploy)** — a self-hosted deploy platform. The
+**[Freim Deploy](https://github.com/ARTFROST1/FreimDeploy)** — a self-hosted deploy platform. The
 Vercel workflow on a server you own: connect a repository, press Deploy, get atomic releases,
 automatic HTTPS, live build logs and a rollback that takes about a second. Node 22, SQLite, Caddy and
 systemd — no Docker, happy on a 1 GB box.
@@ -30,4 +30,4 @@ systemd · Vitest
 
 Open for website work — write in English or Russian.
 
-[![FrostDeploy](https://img.shields.io/badge/FrostDeploy-open_the_project-38bdf8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ARTFROST1/FrostDeploy)
+[![Freim Deploy](https://img.shields.io/badge/Freim_Deploy-open_the_project-38bdf8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ARTFROST1/FreimDeploy)
